@@ -11,6 +11,7 @@
 
     <application
         android:allowBackup="false"
+        android:icon="@drawable/ic_calculator"
         android:label="Calculator"
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:supportsRtl="true">
@@ -27,4 +28,5 @@
         </activity>
 
     </application>
+
 </manifest>
